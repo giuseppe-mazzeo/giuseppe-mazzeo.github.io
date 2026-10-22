@@ -491,11 +491,12 @@ body {
 
 .projetos {
     margin-top: 200px;
+    height: calc(100vh + 148.8px);
 
     h2 {
         width: 100%;
         padding: 40px 0;
-        font-size: 60px;
+        font-size: clamp(32px, 6vw, 60px);
         font-weight: 600;
         text-align: center;
         background-color: var(--card-alt);
@@ -506,7 +507,6 @@ body {
         position: relative;
         display: flex;
         gap: 40px;
-        height: 100vh;
 
         &::after {
             content: "";
@@ -522,7 +522,7 @@ body {
             z-index: 0;
             top: -8px;
             left: -8px;
-            width: 101%;
+            width: 103%;
             height: 105%;
             background: rgba(255, 255, 255, 0.15);
             background-size: cover;
@@ -531,18 +531,33 @@ body {
         }
 
         &.projeto1 {
+            position: absolute;
+            z-index: 3;
+            width: 100%;
+            height: 100%;
+
             &::before {
                 background-image: url('../img/image/stranger-thing-g.png');
             }
         }
 
         &.projeto2 {
+            position: absolute;
+            z-index: 2;
+            width: 100%;
+            height: 100%;
+
             &::before {
                 background-image: url('../img/image/thor-ragnarok-g.png');
             }
         }
 
         &.projeto3 {
+            position: absolute;
+            z-index: 1;
+            width: 100%;
+            height: 100%;
+
             &::after {
                 background: rgba(0, 0, 0, 0.15);
             }
@@ -560,7 +575,7 @@ body {
             .conteudo {
                 position: absolute;
                 top: 50%;
-                left: 20px;
+                left: 80px;
                 max-width: 760px;
                 transform: translateY(-50%);
 
@@ -579,7 +594,7 @@ body {
 
                     h3 {
                         width: fit-content;
-                        font-size: 60px;
+                        font-size: clamp(32px, 4vw, 60px);
                     }
 
                     .textos {
@@ -627,9 +642,9 @@ body {
             align-items: center;
             justify-content: flex-end;
             width: 50%;
-            margin-right: 20px;
+            margin-right: 80px;
 
-            img { 
+            img {
                 object-fit: cover;
             }
 
@@ -643,9 +658,14 @@ body {
             .pequena {
                 position: absolute;
                 bottom: 20.7vh;
-                right: 60px;
-                max-width: 140px;
+                bottom: 130px;
+                left: -20px;
+                max-width: 120px;
                 width: 100%;
+                border-radius: 21px;
+                border-bottom-left-radius: 19px;
+                border-bottom-right-radius: 19px;
+                box-shadow: 0 0 40px rgba(0, 0, 0, 1);
             }
         }
     }
@@ -831,6 +851,20 @@ footer {
     .tecnologias {
         padding: 24px 40px 0;
     }
+
+    .projetos {
+        .projeto {
+            .esquerda {
+                .conteudo {
+                    left: 40px;
+                }
+            }
+
+            .direita {
+                margin-right: 20px;
+            }
+        }
+    }
 }
 
 
@@ -926,6 +960,55 @@ footer {
                 left: inherit;
                 right: 0;
                 bottom: 0px;
+            }
+        }
+    }
+
+    .projetos {
+        .projeto {
+            flex-direction: column-reverse;
+            padding: 0;
+            padding-bottom: 60px;
+
+            .esquerda {
+                width: 100%;
+
+                .conteudo {
+                    position: relative;
+                    max-width: 100%;
+                    left: 0;
+                    margin: 20px;
+                    margin-top: 0;
+
+                    .texto {
+                        .textos {
+                            display: -webkit-box;
+                            -webkit-box-orient: vertical;
+                            -webkit-line-clamp: 4;
+                            overflow: hidden;
+                        }
+                    }
+                }
+            }
+
+            .direita {
+                justify-content: center;
+                width: 100%;
+                margin: 0;
+                padding: 0 20px;
+
+                .grande {
+                    height: 240px;
+                }
+
+                .pequena {
+                    bottom: -10px;
+                    left: clamp(10px, 13vw, 190px);
+                    max-width: 80px;
+                    border-radius: 14px;
+                    border-bottom-left-radius: 16px;
+                    border-bottom-right-radius: 16px;
+                }
             }
         }
     }
