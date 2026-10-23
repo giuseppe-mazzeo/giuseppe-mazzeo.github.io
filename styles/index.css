@@ -124,7 +124,7 @@ body {
 
                 &:hover {
                     color: black;
-                    transform: scale(1.15);
+                    transform: scale(1.05);
                 }
             }
         }
@@ -675,6 +675,9 @@ body {
 
 
 .certificados {
+    margin: 0 80px;
+    margin-top: 60px;
+
     h2 {
         font-size: 60px;
         font-weight: 600;
@@ -687,6 +690,7 @@ body {
 
     .container {
         display: flex;
+        flex-wrap: wrap;
         gap: 20px;
 
         .card {
@@ -875,6 +879,10 @@ footer {
         header {
             padding-left: 24px;
             padding-right: 24px;
+
+            nav {
+                display: none;
+            }
 
             .menu {
                 display: block;
