@@ -697,7 +697,7 @@ body {
             top: 0;
             right: 0;
             width: 2px;
-            height: 240px;
+            height: 280px;
             background-color: rgba(0, 0, 0, .12);
             box-shadow: -2px 0 12px black;
         }
@@ -712,8 +712,8 @@ body {
                 display: flex;
                 flex-direction: column;
                 justify-content: space-between;
-                width: 220px;
-                height: 240px;
+                width: 260px;
+                height: 280px;
                 padding: 16px;
                 border-radius: 16px;
                 background-color: rgba(255, 255, 255, 0.8);
@@ -735,6 +735,13 @@ body {
                                 &.tag-2::before {
                                     background-color: rgba(255, 255, 255, 0.9);
                                 }
+                            }
+                        }
+
+                        .tags {
+                            .tag {
+                                background-color: #425EA9;
+                                color: rgba(255, 255, 255, .9);
                             }
                         }
 
@@ -807,6 +814,23 @@ body {
                                     transform: translateY(-50%);
                                 }
                             }
+                        }
+                    }
+
+                    .tags {
+                        display: flex;
+                        flex-wrap: wrap;
+                        gap: 6px;
+                        margin: 16px 0;
+
+                        .tag {
+                            display: inline-block;
+                            padding: 2px 8px;
+                            border-radius: 12px;
+                            font-size: 11px;
+                            font-weight: 500;
+                            background-color: #E1EAF9;
+                            color: #1E3F99;
                         }
                     }
 
