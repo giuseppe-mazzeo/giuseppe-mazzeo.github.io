@@ -11,7 +11,8 @@
         content="engenharia informática, front-end, back-end, web development, UX/UI design, JavaScript, TypeScript, HTML, CSS, React, Next.js, Tailwind CSS, Python, Java, Django, Three.js, GSAP">
 
     <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/4.0.0/uicons-brands/css/uicons-brands.css'>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=menu" />
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=menu" />
 
     <link rel="stylesheet" href="styles/index.css">
     <link rel="shortcut icon" href="img/favicon/letra-g.png" type="image/x-icon">
@@ -26,12 +27,14 @@
                 <header>
                     <nav>
                         <ul>
-                            <li><a class="assinatura" href="https://github.com/giuseppe-mazzeo" target="_blank">G.</a></li>
+                            <li><a class="assinatura" href="https://github.com/giuseppe-mazzeo" target="_blank">G.</a>
+                            </li>
                             <li><a href="#sobre-mim">Sobre Mim</a></li>
                             <li><a href="#projetos">Projetos</a></li>
                             <li><a href="#certificados">Certificados</a></li>
                             <li><a href="#footer">Contato</a></li>
-                            <li class="hamburguer"><button><span class="material-symbols-outlined">menu</span></button></li>
+                            <li class="hamburguer"><button><span class="material-symbols-outlined">menu</span></button>
+                            </li>
                         </ul>
                     </nav>
 
@@ -435,8 +438,10 @@
                                 </p>
 
                                 <div class="botoes">
-                                    <a class="botao1" target="_blank" href="">Visitar Site</a>
-                                    <a class="botao2" target="_blank" href="">GitHub</a>
+                                    <a class="botao1" target="_blank"
+                                        href="https://giuseppe-mazzeo.github.io/thor-ragnarok/">Visitar Site</a>
+                                    <a class="botao2" target="_blank"
+                                        href="https://github.com/giuseppe-mazzeo/thor-ragnarok">GitHub</a>
                                 </div>
                             </div>
                         </div>
@@ -473,8 +478,10 @@
                                     de tela.
                                 </p>
                                 <div class="botoes">
-                                    <a class="botao1" target="_blank" href="">Visitar Site</a>
-                                    <a class="botao2" target="_blank" href="">GitHub</a>
+                                    <a class="botao1" target="_blank"
+                                        href="https://giuseppe-mazzeo.github.io/pringles/">Visitar Site</a>
+                                    <a class="botao2" target="_blank"
+                                        href="https://github.com/giuseppe-mazzeo/pringles">GitHub</a>
                                 </div>
                             </div>
                         </div>
@@ -484,20 +491,80 @@
 
 
             <section id="certificados">
+                <!-- tag-1 -> Concluído -->
+                <!-- tag-2 -> Em curso -->
+
                 <h2>Certificados</h2>
 
                 <p class="descricao">
                     Além da formação académica, procuro complementar o meu percurso com cursos em áreas que se ligam ao
                     desenvolvimento de software.
                 </p>
+                
+                <div class="sombra"></div>
+
+                <div class="janela">
+                    <button class="fechar">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px"
+                            fill="#000000">
+                            <path
+                                d="M6.4,19L5,17.6L10.6,12L5,6.4L6.4,5L12,10.6L17.6,5L19,6.4L13.4,12L19,17.6L17.6,19L12,13.4L6.4,19Z" />
+                        </svg>
+                    </button>
+
+                    <h3></h3>
+                    <h4></h4>
+
+                    <div class="tags"></div>
+
+                    <img src="" alt="Imagem de um certificado">
+                </div>
 
                 <div class="container">
+                    <!-- Especialista em IA -->
+                    <div class="card especial">
+                        <div class="superior">
+                            <div class="sup">
+                                <p>desde dez 2026</p>
+                                <p class="tag-2">Em curso</p>
+                            </div>
+
+                            <div class="inf">
+                                <h3>Especialista em IA</h3>
+                                <h4>Alura</h4>
+                            </div>
+
+                            <div class="tags">
+                                <span class="tag">Agentes de IA</span>
+                                <span class="tag">RAG</span>
+                                <span class="tag">LangChain</span>
+                                <span class="tag">LangGraph</span>
+                                <span class="tag">Automação com IA</span>
+                                <span class="tag">Governança de IA</span>
+                                <span class="tag">MCP</span>
+                            </div>
+                        </div>
+
+                        <div class="inferior">
+                            <p>205 horas</p>
+                            <button
+                                data-img="img/certificados/freeCodeCamp/certificado-scientific-computing-with-python.jpg">
+                                Ver
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14px" height="14px"
+                                    viewBox="0 -960 960 960" fill="#000">
+                                    <path d="m256-240-56-56 384-384H240v-80h480v480h-80v-344L256-240Z" stroke="#fff"
+                                        stroke-width="32" stroke-linejoin="round" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+
                     <!-- UX Design -->
                     <div class="card especial">
                         <div class="superior">
                             <div class="sup">
-                                <p>desde fev 2026</p>
-                                <p class="tag-2">Em curso</p>
+                                <p>dez 2026</p>
+                                <p class="tag-1">Concluído</p>
                             </div>
 
                             <div class="inf">
@@ -517,14 +584,15 @@
 
                         <div class="inferior">
                             <p>238 horas</p>
-                            <a href="">
+                            <button
+                                data-img="img/certificados/freeCodeCamp/certificado-scientific-computing-with-python.jpg">
                                 Ver
                                 <svg xmlns="http://www.w3.org/2000/svg" width="14px" height="14px"
                                     viewBox="0 -960 960 960" fill="#000">
                                     <path d="m256-240-56-56 384-384H240v-80h480v480h-80v-344L256-240Z" stroke="#fff"
                                         stroke-width="32" stroke-linejoin="round" />
                                 </svg>
-                            </a>
+                            </button>
                         </div>
                     </div>
 
@@ -548,19 +616,21 @@
                                 <span class="tag">Three.js</span>
                                 <span class="tag">GSAP</span>
                                 <span class="tag">Blender</span>
+                                <span class="tag">AI Assisted</span>
                             </div>
                         </div>
 
                         <div class="inferior">
                             <p>14 horas</p>
-                            <a href="">
+                            <button
+                                data-img="img/certificados/freeCodeCamp/certificado-scientific-computing-with-python.jpg">
                                 Ver
                                 <svg xmlns="http://www.w3.org/2000/svg" width="14px" height="14px"
                                     viewBox="0 -960 960 960" fill="#000">
                                     <path d="m256-240-56-56 384-384H240v-80h480v480h-80v-344L256-240Z" stroke="#000"
                                         stroke-width="32" stroke-linejoin="round" />
                                 </svg>
-                            </a>
+                            </button>
                         </div>
                     </div>
 
@@ -576,18 +646,29 @@
                                 <h3>DevArt: Um Novo Dia</h3>
                                 <h4>Gustavo Campelo</h4>
                             </div>
+
+                            <div class="tags">
+                                <span class="tag">HTML5</span>
+                                <span class="tag">CSS3</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">Three.js</span>
+                                <span class="tag">GSAP</span>
+                                <span class="tag">Blender</span>
+                                <span class="tag">AI Assisted</span>
+                            </div>
                         </div>
 
                         <div class="inferior">
                             <p>12 horas</p>
-                            <a href="">
+                            <button
+                                data-img="img/certificados/freeCodeCamp/certificado-scientific-computing-with-python.jpg">
                                 Ver
                                 <svg xmlns="http://www.w3.org/2000/svg" width="14px" height="14px"
                                     viewBox="0 -960 960 960" fill="#000">
                                     <path d="m256-240-56-56 384-384H240v-80h480v480h-80v-344L256-240Z" stroke="#000"
                                         stroke-width="32" stroke-linejoin="round" />
                                 </svg>
-                            </a>
+                            </button>
                         </div>
                     </div>
 
@@ -616,41 +697,46 @@
 
                         <div class="inferior">
                             <p>10 horas</p>
-                            <a href="">
+                            <button
+                                data-img="img/certificados/freeCodeCamp/certificado-scientific-computing-with-python.jpg">
                                 Ver
                                 <svg xmlns="http://www.w3.org/2000/svg" width="14px" height="14px"
                                     viewBox="0 -960 960 960" fill="#000">
                                     <path d="m256-240-56-56 384-384H240v-80h480v480h-80v-344L256-240Z" stroke="#000"
                                         stroke-width="32" stroke-linejoin="round" />
                                 </svg>
-                            </a>
+                            </button>
                         </div>
                     </div>
 
                     <!-- DevArt: Agência 3D -->
-                    <div class="card">
+                    <!-- <div class="card"> -->
                         <div class="superior">
                             <div class="sup">
                                 <p>abr 2026</p>
                                 <p class="tag-1">Concluído</p>
                             </div>
+
                             <div class="inf">
                                 <h3>DevArt: Agência 3D</h3>
                                 <h4>Gustavo Campelo</h4>
                             </div>
+
+
                         </div>
 
                         <div class="inferior">
                             <p>10 horas</p>
-                            <a href="">
+                            <button
+                                data-img="img/certificados/freeCodeCamp/certificado-scientific-computing-with-python.jpg">
                                 Ver
                                 <svg xmlns="http://www.w3.org/2000/svg" width="14px" height="14px"
                                     viewBox="0 -960 960 960" fill="#000">
                                     <path d="m256-240-56-56 384-384H240v-80h480v480h-80v-344L256-240Z" />
                                 </svg>
-                            </a>
+                            </button>
                         </div>
-                    </div>
+                    <!-- </div> -->
 
                     <!-- TecWeb -->
                     <div class="card">
@@ -677,13 +763,14 @@
 
                         <div class="inferior">
                             <p></p>
-                            <a href="">
+                            <button
+                                data-img="img/certificados/freeCodeCamp/certificado-scientific-computing-with-python.jpg">
                                 Ver
                                 <svg xmlns="http://www.w3.org/2000/svg" width="14px" height="14px"
                                     viewBox="0 -960 960 960" fill="#000">
                                     <path d="m256-240-56-56 384-384H240v-80h480v480h-80v-344L256-240Z" />
                                 </svg>
-                            </a>
+                            </button>
                         </div>
                     </div>
 
@@ -707,13 +794,14 @@
 
                         <div class="inferior">
                             <p>8 horas</p>
-                            <a href="">
+                            <button
+                                data-img="img/certificados/freeCodeCamp/certificado-scientific-computing-with-python.jpg">
                                 Ver
                                 <svg xmlns="http://www.w3.org/2000/svg" width="14px" height="14px"
                                     viewBox="0 -960 960 960" fill="#000">
                                     <path d="m256-240-56-56 384-384H240v-80h480v480h-80v-344L256-240Z" />
                                 </svg>
-                            </a>
+                            </button>
                         </div>
                     </div>
 
@@ -737,13 +825,14 @@
 
                         <div class="inferior">
                             <p>8 horas</p>
-                            <a href="">
+                            <button
+                                data-img="img/certificados/freeCodeCamp/certificado-scientific-computing-with-python.jpg">
                                 Ver
                                 <svg xmlns="http://www.w3.org/2000/svg" width="14px" height="14px"
                                     viewBox="0 -960 960 960" fill="#000">
                                     <path d="m256-240-56-56 384-384H240v-80h480v480h-80v-344L256-240Z" />
                                 </svg>
-                            </a>
+                            </button>
                         </div>
                     </div>
 
@@ -767,13 +856,14 @@
 
                         <div class="inferior">
                             <p>10 horas</p>
-                            <a href="">
+                            <button
+                                data-img="img/certificados/freeCodeCamp/certificado-scientific-computing-with-python.jpg">
                                 Ver
                                 <svg xmlns="http://www.w3.org/2000/svg" width="14px" height="14px"
                                     viewBox="0 -960 960 960" fill="#000">
                                     <path d="m256-240-56-56 384-384H240v-80h480v480h-80v-344L256-240Z" />
                                 </svg>
-                            </a>
+                            </button>
                         </div>
                     </div>
 
@@ -801,13 +891,14 @@
 
                         <div class="inferior">
                             <p>300 horas</p>
-                            <a href="">
+                            <button
+                                data-img="img/certificados/freeCodeCamp/certificado-scientific-computing-with-python.jpg">
                                 Ver
                                 <svg xmlns="http://www.w3.org/2000/svg" width="14px" height="14px"
                                     viewBox="0 -960 960 960" fill="#000">
                                     <path d="m256-240-56-56 384-384H240v-80h480v480h-80v-344L256-240Z" />
                                 </svg>
-                            </a>
+                            </button>
                         </div>
                     </div>
                 </div>
