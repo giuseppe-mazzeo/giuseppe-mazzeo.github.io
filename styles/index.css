@@ -68,6 +68,10 @@ section {
 }
 
 
+html,
+body {
+    background-color: var(--card-alt);
+}
 
 
 body {
@@ -82,7 +86,7 @@ body {
     overflow: hidden;
     position: relative;
     height: 100vh;
-    padding: 20px 40px 0;
+    padding: max(20px, env(safe-area-inset-top)) 40px 0;
 
     nav {
         ul {
@@ -144,6 +148,7 @@ body {
         width: 200px;
         height: 100vh;
         padding: 20px;
+        padding-bottom: calc(24px + env(safe-area-inset-bottom));
         background-image: linear-gradient(130deg, var(--fundo-1), var(--fundo-2));
         transition: .3s ease;
 
@@ -954,7 +959,7 @@ body {
 
 
 footer {
-    padding: 10vh 40px 32px;
+    padding: 10vh 40px calc(24px + env(safe-area-inset-bottom));
 
     h2 {
         position: relative;
@@ -979,7 +984,6 @@ footer {
 
             li {
                 display: flex;
-                padding: 20px 0;
                 border-top: 2px solid black;
 
                 &:last-child {
@@ -991,6 +995,7 @@ footer {
                     justify-content: space-between;
                     align-items: center;
                     width: 100%;
+                    padding: 20px 0;
                     font-size: 18px;
                     font-weight: 600;
 
@@ -1169,11 +1174,13 @@ footer {
         }
 
         .conteudo {
+            justify-content: start;
             height: min(calc(95% - 52px), 70vh);
-            margin-top: 40px;
 
             h1 {
                 width: 100%;
+                margin: 32px 0;
+                margin-bottom: 40px;
                 font-size: clamp(60px, 17vw, 240px);
 
                 span:first-child {
