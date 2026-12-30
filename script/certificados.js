@@ -33,7 +33,7 @@ cardsCertificados.forEach((card) => {
     const tags = card.querySelectorAll('.tag')
     const img = card.querySelector('button').dataset.img;
 
-    card.querySelector('button').addEventListener('click', () => {
+    card.addEventListener('click', () => {
         abrirJanela(h3, h4, tags, img);
     });
 });
