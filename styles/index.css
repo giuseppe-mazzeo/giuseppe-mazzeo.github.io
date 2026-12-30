@@ -184,7 +184,7 @@ body {
 
                     li {
                         a {
-                            padding: 20px 0; 
+                            padding: 20px 0;
                             font-size: 20px;
 
                             &::after {
@@ -250,18 +250,19 @@ body {
     .conteudo {
         display: flex;
         flex-direction: column;
-        padding-top: 48px;
+        justify-content: space-between;
+        height: min(calc(95% - 52px), 85vh);
 
         h1 {
             display: flex;
             flex-direction: column;
             width: 60%;
-            margin-bottom: 48px;
-            font-size: clamp(10px, 9.5vw, 140px);
+            font-size: clamp(10px, 10vw, 150px);
             font-weight: 800;
+            margin: auto 0;
 
             span:first-child {
-                margin-bottom: clamp(-50px, -3vw, 0px);
+                margin-bottom: -3vw;
             }
         }
 
@@ -463,8 +464,42 @@ body {
                     align-items: center;
                     gap: 4px;
                     padding: 8px 20px;
-                    border: 1px solid black;
+                    border: 2px solid black;
                     border-radius: 99px;
+                    font-weight: 600;
+                    transition: .2s ease;
+
+                    &.ativo {
+                        background-color: black;
+                        color: rgba(255, 255, 255, 0.85);
+
+                        span {
+                            background-color: rgba(255, 255, 255, 0.3);
+                        }
+
+                        &.a {
+
+                            .span1,
+                            .span2,
+                            .span3 {
+                                background-color: white;
+                            }
+                        }
+
+                        &.i {
+
+                            .span1,
+                            .span2 {
+                                background-color: white;
+                            }
+                        }
+
+                        &.b {
+                            .span1 {
+                                background-color: white;
+                            }
+                        }
+                    }
 
                     span:first-child {
                         margin-left: 6px;
@@ -1107,7 +1142,7 @@ footer {
 
 @media screen and (max-width: 840px) {
     #hero {
-        max-height: 880px;
+        max-height: 940px;
         height: calc(100vh + 40vw);
 
         .aba-lateral,
@@ -1144,12 +1179,12 @@ footer {
         }
 
         .conteudo {
-            padding-top: 32px;
+            height: min(calc(95% - 52px), 70vh);
+            margin-top: 40px;
 
             h1 {
                 width: 100%;
-                margin-bottom: 32px;
-                font-size: clamp(60px, 16vw, 240px);
+                font-size: clamp(60px, 17vw, 240px);
 
                 span:first-child {
                     margin-bottom: -5vw;

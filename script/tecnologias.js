@@ -3,13 +3,12 @@ const cardsTecnologias = document.querySelectorAll('.todas-tecnologias .card');
 
 
 function percorreCards(nivel = '') {
-    if (nivel==='') {
+    if (nivel === '') {
         cardsTecnologias.forEach((card) => {
             card.classList.remove('ofuscaCard')
         });
         return;
     }
-
 
     cardsTecnologias.forEach((card) => {
         if (!card.classList.contains(nivel)) {
@@ -21,16 +20,30 @@ function percorreCards(nivel = '') {
 }
 
 
+function removerAtivos() {
+    botoesNivel.forEach((botao) => {
+        botao.classList.remove('ativo');
+    })
+}
+
 
 botoesNivel[0].addEventListener('click', () => {
-    percorreCards()
+    removerAtivos();
+    botoesNivel[0].classList.add('ativo');
+    percorreCards();
 });
 botoesNivel[1].addEventListener('click', () => {
-    percorreCards('a')
+    removerAtivos();
+    botoesNivel[1].classList.add('ativo');
+    percorreCards('a');
 });
 botoesNivel[2].addEventListener('click', () => {
-    percorreCards('i')
+    removerAtivos();
+    botoesNivel[2].classList.add('ativo');
+    percorreCards('i');
 });
 botoesNivel[3].addEventListener('click', () => {
-    percorreCards('b')
+    removerAtivos();
+    botoesNivel[3].classList.add('ativo');
+    percorreCards('b');
 });
