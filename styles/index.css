@@ -593,6 +593,7 @@ body {
         display: flex;
         flex-direction: column;
         padding: 5vw 40px;
+        padding-bottom: max(5vw, 60px);
 
         &.projeto1 {
             background-color: #74090f;
@@ -643,57 +644,45 @@ body {
 
             .textos {
                 display: flex;
+                align-items: center;
                 gap: 40px;
                 width: 100%;
-                padding-top: 16px;
+                padding-top: max(16px, 2vw);
                 line-height: 20px;
 
                 p {
-                    max-width: 450px;
+                    max-width: 700px;
                     width: 100%;
                     line-height: 26px;
                     color: rgba(255, 255, 255, 0.85);
                 }
 
-                .primeiro {
+                .botoes {
                     display: flex;
-                    flex-direction: column;
-                    gap: 20px;
-                }
+                    gap: 16px;
 
-                .segundo {
-                    display: flex;
-                    flex-direction: column;
-                    justify-content: space-between;
+                    a {
+                        height: fit-content;
+                        width: 160px;
+                        padding: 14px 0;
+                        border: 2px solid rgba(255, 255, 255, 0.8);
+                        border-radius: 16px;
+                        font-weight: 600;
+                        text-align: center;
+                        transition: .3s ease;
 
-                    .botoes {
-                        display: flex;
-                        gap: 16px;
-                        margin-top: 20px;
+                        &.botao1 {
+                            background-color: rgba(255, 255, 255, 0.85);
+                            color: black;
+                        }
 
-                        a {
-                            height: fit-content;
-                            width: 160px;
-                            padding: 14px 0;
-                            border: 2px solid rgba(255, 255, 255, 0.8);
-                            border-radius: 16px;
-                            font-weight: 600;
-                            text-align: center;
-                            transition: .3s ease;
+                        &.botao2 {
+                            background-color: transparent;
+                            color: rgba(255, 255, 255, 0.9);
+                        }
 
-                            &.botao1 {
-                                background-color: rgba(255, 255, 255, 0.85);
-                                color: black;
-                            }
-
-                            &.botao2 {
-                                background-color: transparent;
-                                color: rgba(255, 255, 255, 0.9);
-                            }
-
-                            &:hover {
-                                transform: translateY(-4px);
-                            }
+                        &:hover {
+                            transform: translateY(-4px);
                         }
                     }
                 }
@@ -1126,6 +1115,7 @@ footer {
             .conteudo {
                 .textos {
                     flex-direction: column;
+                    align-items: start;
                     gap: 20px;
 
                     p {
