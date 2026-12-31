@@ -50,3 +50,12 @@ export function animarHero() {
         clearProps: 'all'
     });
 }
+
+
+export function animarAbaLateral() {
+    gsap.from('#hero .aba-lateral li', {
+        opacity: 0,
+        x: -20,
+        stagger: .2
+    });
+}
