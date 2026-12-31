@@ -70,7 +70,7 @@ section {
 
 html,
 body {
-    background-color: var(--card-alt);
+    background-color: var(--fundo-1);
 }
 
 
@@ -1137,8 +1137,9 @@ footer {
 
 @media screen and (max-width: 840px) {
     #hero {
-        max-height: 940px;
-        height: calc(100vh + 40vw);
+        max-height: none;
+        min-height: 100svh;
+        height: auto;
 
         .aba-lateral,
         .sombra {
@@ -1175,7 +1176,7 @@ footer {
 
         .conteudo {
             justify-content: start;
-            height: min(calc(95% - 52px), 70vh);
+            height: auto;
 
             h1 {
                 width: 100%;
@@ -1191,9 +1192,14 @@ footer {
 
         img {
             position: static;
-            width: 35vw;
-            margin: 30vw auto 0;
-            transform: scale(1.6) translateX(50%);
+            max-width: none;
+            width: min(88%, 420px);
+            height: 400px;
+            margin: auto auto 0;
+            padding-top: 32px;
+            object-fit: cover;
+            object-position: top;
+            transform: none;
         }
     }
 
