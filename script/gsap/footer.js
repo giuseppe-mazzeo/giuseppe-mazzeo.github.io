@@ -4,7 +4,7 @@ export function animarFooter() {
         scrollTrigger: {
             trigger: '#footer',
             start: 'top 50%',
-            markers: true,
+            // markers: true,
         },
     });
 
