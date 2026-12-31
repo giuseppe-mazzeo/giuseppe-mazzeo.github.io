@@ -442,8 +442,8 @@ body {
     }
 
     .ofuscaCard {
-        opacity: .4;
-        transform: none !important;
+        filter: opacity(.4);
+        translate: none !important;
     }
 
     .textos {
@@ -554,10 +554,10 @@ body {
                     padding: 12px;
                     border-radius: 10px;
                     background-color: white;
-                    transition: .3s ease;
+                    transition: translate .3s ease, filter .4s ease;
 
                     &:hover {
-                        transform: translateY(-4px);
+                        translate: 0 -4px;
                     }
 
                     img {
