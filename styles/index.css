@@ -549,6 +549,7 @@ body {
                 .card {
                     display: flex;
                     align-items: center;
+                    min-width: 128px;
                     width: 180px;
                     height: 60px;
                     padding: 12px;
@@ -589,6 +590,11 @@ body {
 
 
 
+@keyframes seta-descer {
+    0% { translate: 0 0; }
+    50% { translate: 0 -6px; }
+    100% { translate: 0 0; }
+}
 
 #projetos {
     padding: 0;
@@ -600,10 +606,12 @@ body {
     }
 
     .projeto {
+        position: relative;
         display: flex;
         flex-direction: column;
-        padding: 5vw 40px;
-        padding-bottom: max(5vw, 60px);
+        height: 105vh;
+        min-height: 600px;
+        padding: clamp(24px, 4vh, 48px) 40px;
 
         &.projeto1 {
             background-color: #74090f;
@@ -617,34 +625,74 @@ body {
             background-color: #00503A;
         }
 
+        .seta {
+            position: sticky;
+            top: 90%;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            gap: 8px;
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.8);
+      
+            p {
+                color: rgba(255, 255, 255, 0.8);
+
+                span {
+                    display: inline-block;
+                    animation: seta-descer 2s ease-in-out infinite;
+                    
+                    &.ponto1 {
+                        animation-delay: 0s;
+                        margin-left: 4px;
+                    }
+                    &.ponto2 {
+                        animation-delay: .15s;
+                    }
+                    &.ponto3 {
+                        animation-delay: .3s;
+                    }
+                }
+            }
+            
+            svg {
+                animation: seta-descer 2s ease-in-out infinite;
+            }
+        }
+
         h3 {
-            margin-bottom: 20px;
-            font-size: clamp(36px, 7vw, 100px);
+            margin-bottom: clamp(12px, 2vh, 20px);
+            font-size: clamp(36px, min(6vw, 9vh), 100px);
+            line-height: 1.1;
             color: rgba(255, 255, 255, 0.95);
         }
 
         .telas {
             position: relative;
-            display: flex;
-            align-items: center;
-            width: 100%;
-            margin: 0 0 40px 0;
+            display: 1;
+            min-height: 0;
+            margin-bottom: clamp(24px, 5vh, 48px);
 
             img {
-                object-fit: cover;
+                object-fit: contain;
             }
 
             .grande {
+                display: block;
                 width: 100%;
+                height: 100%;
+                margin: auto;
                 border-radius: 16px;
+                object-fit: cover;
+                object-position: top;
             }
 
             .pequena {
                 position: absolute;
-                right: 7%;
-                bottom: -8%;
-                max-width: 240px;
-                width: 17vw;
+                right: 5%;
+                bottom: -5%;
+                width: auto;
+                height: 80%;
             }
         }
 
@@ -655,13 +703,13 @@ body {
             .textos {
                 display: flex;
                 align-items: center;
-                gap: 40px;
+                gap: 48px;
                 width: 100%;
-                padding-top: max(16px, 2vw);
+                padding-top: 0;
                 line-height: 20px;
 
                 p {
-                    max-width: 700px;
+                    max-width: 760px;
                     width: 100%;
                     line-height: 26px;
                     color: rgba(255, 255, 255, 0.85);
@@ -679,7 +727,7 @@ body {
                         border-radius: 16px;
                         font-weight: 600;
                         text-align: center;
-                        transition: .3s ease;
+                        transition: translate .3s ease;
 
                         &.botao1 {
                             background-color: rgba(255, 255, 255, 0.85);
@@ -692,7 +740,7 @@ body {
                         }
 
                         &:hover {
-                            transform: translateY(-4px);
+                            translate: 0 -4px;
                         }
                     }
                 }
@@ -1122,6 +1170,8 @@ footer {
         }
 
         .projeto {
+            justify-content: center;
+
             .conteudo {
                 .textos {
                     flex-direction: column;
